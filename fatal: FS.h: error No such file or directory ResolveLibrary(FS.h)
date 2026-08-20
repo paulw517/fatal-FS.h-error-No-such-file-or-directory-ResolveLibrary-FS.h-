@@ -1,0 +1,9 @@
+Working with a Elecrow 3.5in ILI9488 TFT Display and ESP32_SDcard_jpeg.ino Arduino 1.8.12 (older HP PC)
+
+ESP32_SDcard_jpeg:17:10: Alternatives for FS.h: []	
+fatal: FS.h: error No such file or directory ResolveLibrary(FS.h)
+exit status 1
+FS.h: No such file or directory
+Using library SPI at version 2.0.0 in folder: C:\Users\Paul\Documents\Arduino\libraries\SPI 
+exit status 1
+FS.h: No such file or directory
